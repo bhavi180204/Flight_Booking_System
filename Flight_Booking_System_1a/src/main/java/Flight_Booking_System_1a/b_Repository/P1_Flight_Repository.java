@@ -14,5 +14,7 @@ public interface P1_Flight_Repository extends JpaRepository<P1_Flight,Integer> {
 	
 	//5.getFlightByAirline
 	List<P1_Flight> findByAirline(String airline);
+	
+	//6
 }
 
